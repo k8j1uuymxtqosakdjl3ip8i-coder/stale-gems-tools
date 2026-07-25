@@ -1,0 +1,36 @@
+AllCops:
+  NewCops: enable
+  TargetRubyVersion: 3.2
+  SuggestExtensions: false
+  Exclude:
+    - 'vendor/**/*'
+
+Layout/LineLength:
+  Max: 130
+
+Metrics/MethodLength:
+  Max: 15
+  Exclude:
+    - 'test/**/*'
+
+Metrics/AbcSize:
+  Exclude:
+    - 'test/**/*'
+
+Metrics/ClassLength:
+  Exclude:
+    - 'test/**/*'
+
+Lint/UnusedBlockArgument:
+  Exclude:
+    - 'test/**/*'
+
+Style/FormatStringToken:
+  Enabled: false
+
+Style/RedundantFormat:
+  Enabled: false
+
+Style/OpenStructUse:
+  Exclude:
+    - 'test/**/*'
